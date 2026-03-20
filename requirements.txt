@@ -1,0 +1,21 @@
+# 短视频平台数据分析 - 依赖包
+
+# 数据处理
+pandas>=1.5.0
+numpy>=1.21.0
+
+# 数据可视化
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# 统计分析
+scipy>=1.9.0
+
+# 数据库连接（可选）
+# pymysql>=1.0.0
+# psycopg2-binary>=2.9.0
+# sqlalchemy>=1.4.0
+
+# Jupyter Notebook支持（可选）
+# jupyter>=1.0.0
+# ipython>=8.0.0
